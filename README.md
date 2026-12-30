@@ -2,7 +2,11 @@
 
 15 SQL practice questions covering filtering, aggregates, sorting, joins, and subqueries. Each query was executed against the official Sakila sample data in MySQL Community Server 8.4.8.
 
-## Files
+## Assignment 2
+
+- [Assignment 2 — queries, results and instructions](SQL/assignment_2/README.md): seven additional questions on duplicates, text functions, payment rollups, leap years, year-end dates and quarters.
+
+## Assignment 1 files
 
 - [SQL/assignment_queries.sql](SQL/assignment_queries.sql) — all 15 questions and answers in one Workbench-ready script.
 - [SQL/output_summary.md](SQL/output_summary.md) — each query, result row count, and preview.
